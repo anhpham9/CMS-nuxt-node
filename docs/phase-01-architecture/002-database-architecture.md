@@ -1,4 +1,4 @@
-## BÀI 002 - Thiết kế Database Framework
+## Bài 002 - Thiết kế Database Framework
 
 **Mục tiêu**
 

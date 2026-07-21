@@ -1,4 +1,4 @@
-## Bài 008 – Design System & UI Component Library
+## Bài 008 - Design System & UI Component Library
 
 **Mục tiêu bài này**
 

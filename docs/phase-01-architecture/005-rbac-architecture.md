@@ -1,4 +1,4 @@
-## BÀI 005 - Thiết kế RBAC (Role Based Access Control)
+## Bài 005 - Thiết kế RBAC (Role Based Access Control)
 
 **Mục tiêu**
 

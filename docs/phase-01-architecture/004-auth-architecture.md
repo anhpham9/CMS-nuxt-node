@@ -1,4 +1,4 @@
-## Bài 004 — Thiết kế Authentication cho 2 hệ thống độc lập
+## Bài 004 - Thiết kế Authentication cho 2 hệ thống độc lập
 
 **Frontend**
 

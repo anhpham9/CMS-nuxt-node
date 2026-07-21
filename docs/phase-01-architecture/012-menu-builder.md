@@ -1,4 +1,4 @@
-## Bài 012 — Menu Builder & Navigation Manager
+## Bài 012 - Menu Builder & Navigation Manager
 
 **Mục tiêu**
 

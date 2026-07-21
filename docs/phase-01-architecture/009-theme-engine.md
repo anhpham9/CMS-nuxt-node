@@ -1,4 +1,4 @@
-## Bài 009 – Theme Engine & CMS quản lý giao diện
+## Bài 009 - Theme Engine & CMS quản lý giao diện
 
 **Mục tiêu**
 

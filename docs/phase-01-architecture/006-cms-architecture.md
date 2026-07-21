@@ -1,4 +1,4 @@
-## BÀI 006 — CMS Core Architecture
+## Bài 006 - CMS Core Architecture
 
 **Mục tiêu**
 
@@ -64,9 +64,9 @@ Vai trò từng file
 |--|--|
 |news.routes.js|   Khai báo API|
 |news.controller.js| Nhận request, trả response|
-|news.service.js|    Busineresponse|
-|news.repository.js| Query response|
-|news.validator.js|  Validateresponse|
+|news.service.js| Chứa business logic|
+|news.repository.js| Query database|
+|news.validator.js| Validate request input|
 
 ---
 
@@ -261,12 +261,12 @@ Mọi action admin đều ghi log
 
 |Action| Ghi log|
 |--|--|
-|CreatAction| news.crelog|
-|UpdatAction| news.updlog|
-|DeletAction| news.dellog|
-|Action| admin.lolog|
-|Change SeAction| settings.updlog|
-|Restore Action| backup.restlog|ditService.log()
+|Create Action| news.create|
+|Update Action| news.update|
+|Delete Action| news.delete|
+|Login Action| admin.login|
+|Change Settings| settings.update|
+|Restore Backup| backup.restore|
 
 AuditService.log()
 

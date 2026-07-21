@@ -21,7 +21,7 @@ Giống Strapi.
 
 ---
 
-## Kiến trúc
+### Kiến trúc
 
 ```Bash
 Nuxt CMS

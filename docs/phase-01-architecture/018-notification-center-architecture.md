@@ -1,4 +1,4 @@
-## Bài 018 – Notification Center Architecture
+## Bài 018 - Notification Center Architecture
 
 **Mục tiêu**
 

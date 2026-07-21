@@ -1,4 +1,4 @@
-## Bài 014 — Theme Engine & Runtime Styling Architecture
+## Bài 014 - Theme Engine & Runtime Styling Architecture
 
 **Mục tiêu**
 

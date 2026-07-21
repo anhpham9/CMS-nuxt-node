@@ -1,4 +1,4 @@
-## Bài 017 — Workflow Engine & Approval System
+## Bài 017 - Workflow Engine & Approval System
 
 **Mục tiêu**
 
@@ -422,7 +422,7 @@ Có bài chờ duyệt.
 
 ---
 
-**Permission
+**Permission**
 
 Không phải ai cũng
 
@@ -1088,7 +1088,7 @@ Sau bài này, kiến trúc CMS đã có:
 ---
 
 
-## tham khao
+### Tham khảo
 
 Đây không phải Logger.
 

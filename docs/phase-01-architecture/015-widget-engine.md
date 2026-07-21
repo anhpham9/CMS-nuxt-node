@@ -1,4 +1,4 @@
-## Bài 015 — Widget Engine & Dynamic Component System
+## Bài 015 - Widget Engine & Dynamic Component System
 
 **Mục tiêu**
 

@@ -1,4 +1,4 @@
-## Bài 013 – SEO Manager & Dynamic Metadata
+## Bài 013 - SEO Manager & Dynamic Metadata
 
 **Mục tiêu**
 

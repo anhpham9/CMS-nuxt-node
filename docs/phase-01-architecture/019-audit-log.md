@@ -1,4 +1,4 @@
-## Bài 019 – Audit Log & Activity System
+## Bài 019 - Audit Log & Activity System
 
 **Mục tiêu**
 

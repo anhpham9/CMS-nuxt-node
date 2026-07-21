@@ -1,4 +1,4 @@
-## Bài 020 — Scheduler, Queue & Automation Engine
+## Bài 020 - Scheduler, Queue & Automation Engine
 
 Đây là module mà gần như tất cả CMS Enterprise đều có.
 

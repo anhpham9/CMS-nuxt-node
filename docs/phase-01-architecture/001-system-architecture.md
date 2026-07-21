@@ -413,7 +413,7 @@ admin.ts
 **member**
 
 ```Bash
-/member/**
+/member/\*\*
 
 ```
 
@@ -422,7 +422,7 @@ admin.ts
 **admin**
 
 ```Bash
-/admin/**
+/admin/\*\*
 
 ```
 

@@ -1,4 +1,4 @@
-## Bài 016 — Form Builder Engine (Dynamic Form System)
+## Bài 016 - Form Builder Engine (Dynamic Form System)
 
 **Mục tiêu**
 
@@ -451,7 +451,7 @@ Render.
 
 ---
 
-**Submit Action
+**Submit Action**
 
 Một Form có thể
 

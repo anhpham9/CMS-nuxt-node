@@ -1,4 +1,4 @@
-## Bài 010 – Page Builder CMS (Layout Builder)
+## Bài 010 - Page Builder CMS (Layout Builder)
 
 **Mục tiêu**
 
