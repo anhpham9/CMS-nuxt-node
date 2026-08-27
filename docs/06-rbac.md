@@ -1,7 +1,0 @@
-Admin
-
-Editor
-
-Customer
-
-Guest
